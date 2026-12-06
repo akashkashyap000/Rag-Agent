@@ -7,7 +7,8 @@ A chatbot that answers questions from a set of PDFs and tells you which page eac
 
 ![Chat](UI/CHAT.png)
 ![Follow-up question](UI/Follow-up.png)
-![Sources with page citations](UI/Sources.png)
+![Answer with page citations](UI/Sources.png)
+
 ## Why I built this
 
 I wanted to see how a RAG pipeline works end to end instead of just reading about it. Asking an LLM about a long document usually ends in confident answers you can't check. So I built something where the answer comes from the document itself, and every reply points to a page number you can open and verify.
