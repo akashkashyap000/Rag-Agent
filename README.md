@@ -15,7 +15,7 @@ I wanted to see how a RAG pipeline works end to end instead of just reading abou
 
 ## What it does
 
-- Reads 5 PDFs and splits them into 3,093 chunks that can be searched
+- Reads 5 PDFs (1,000+ pages) and splits them into 3,093 chunks that can be searched
 - Finds the most relevant chunks for a question and gives them to the LLM as context
 - Rewrites follow-up questions so they make sense on their own. If you ask "and what are its limits?", it first works out what "its" refers to from the chat history, then searches
 - Shows the PDF page numbers behind every answer
@@ -44,7 +44,7 @@ I wanted to see how a RAG pipeline works end to end instead of just reading abou
 ## Project structure
 
 ```
-Data/                      source PDFs
+Data/                      source PDFs (the SQL book is not included)
 UI/                        screenshots of the app
 chroma_db/                 saved vector store
 App.py                     Streamlit app
@@ -52,6 +52,8 @@ Ingest_Retrieval.ipynb     notebook for loading, chunking, embedding and retriev
 RagChain.ipynb             notebook for the full question-answer chain
 requirements.txt
 ```
+
+The vector store in `chroma_db/` was built from all 5 PDFs, so the app works without the SQL book file being in the repo.
 
 ## Running it locally
 
